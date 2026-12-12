@@ -1,0 +1,10 @@
+ls: no se puede abrir el directorio '/home/docente': Permiso denegado
+tar (child): /home/docente/postura_inicial.tar.gz: No se puede efectuar open: Permiso denegado
+tar (child): Error is not recoverable: exiting now
+
+gzip: stdin: unexpected end of file
+tar: Child returned status 2
+tar: Error is not recoverable: exiting now
+drwx------ 2 estudiante1 estudiante1 4096 nov 28 15:20 /home/estudiante1
+su propio home funciona
+drwx------ 5 docente docente 4096 dic  9 19:10 /home/docente

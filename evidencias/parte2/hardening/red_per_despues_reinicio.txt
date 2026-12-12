@@ -1,0 +1,34 @@
+mié 09 dic 2026 22:24:51 -03
+         arranque del sistema 2026-12-09 19:50
+net.ipv4.conf.all.accept_redirects = 0
+net.ipv4.conf.all.accept_source_route = 0
+net.ipv4.conf.all.rp_filter = 1
+net.ipv4.conf.all.send_redirects = 0
+net.ipv4.conf.default.accept_redirects = 0
+net.ipv4.conf.default.accept_source_route = 0
+net.ipv4.conf.default.rp_filter = 1
+net.ipv4.conf.default.send_redirects = 0
+net.ipv4.conf.eth0.accept_redirects = 0
+net.ipv4.conf.eth0.accept_source_route = 0
+net.ipv4.conf.eth0.rp_filter = 1
+net.ipv4.conf.eth0.send_redirects = 0
+net.ipv4.conf.eth1.accept_redirects = 0
+net.ipv4.conf.eth1.accept_source_route = 0
+net.ipv4.conf.eth1.rp_filter = 1
+net.ipv4.conf.eth1.send_redirects = 0
+net.ipv4.conf.lo.accept_redirects = 0
+net.ipv4.conf.lo.accept_source_route = 0
+net.ipv4.conf.lo.rp_filter = 1
+net.ipv4.conf.lo.send_redirects = 0
+net.ipv6.conf.all.accept_redirects = 0
+net.ipv6.conf.all.accept_source_route = 0
+net.ipv6.conf.default.accept_redirects = 0
+net.ipv6.conf.default.accept_source_route = 0
+net.ipv6.conf.eth0.accept_redirects = 0
+net.ipv6.conf.eth0.accept_source_route = 0
+net.ipv6.conf.eth1.accept_redirects = 0
+net.ipv6.conf.eth1.accept_source_route = 0
+net.ipv6.conf.lo.accept_redirects = 0
+net.ipv6.conf.lo.accept_source_route = 0
+SUID/SGID: 6
+active

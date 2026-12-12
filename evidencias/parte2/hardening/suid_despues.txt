@@ -1,0 +1,6 @@
+-rwsr-xr-x 1 root root 511288 dic  6 20:12 /usr/bin/passwd
+-rwsr-xr-x 1 root root 332512 nov 17 20:55 /usr/bin/ping
+-rwsr-x--- 1 root wheel 175928 dic  6 20:12 /usr/bin/su
+-rwsr-xr-x 1 root root 1073720 dic  3 17:35 /usr/bin/sudo
+---s--x--- 1 root messagebus 84992 nov 20 10:05 /usr/libexec/dbus-daemon-launch-helper
+-rwsr-xr-x 1 root root 55984 dic  6 20:08 /usr/sbin/unix_chkpwd

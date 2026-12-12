@@ -1,0 +1,8 @@
+mié 09 dic 2026 22:25:57 -03
+Netid State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+udp   UNCONN 0      0         127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=720,fd=19))
+udp   UNCONN 0      0         127.0.0.53:53        0.0.0.0:*    users:(("systemd-resolve",pid=720,fd=17))
+tcp   LISTEN 0      0         127.0.0.53:53        0.0.0.0:*    users:(("systemd-resolve",pid=720,fd=18))
+tcp   LISTEN 0      0         127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=720,fd=20))
+tcp   LISTEN 0      0            0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=242,fd=6))
+tcp   LISTEN 0      0                  *:22              *:*    users:(("sshd",pid=242,fd=7))

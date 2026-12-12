@@ -1,0 +1,14 @@
+-su: línea 1: /usr/bin/su: Permiso denegado
+/usr/bin/su: unrecognized option '--version'
+Usage: su [options] [-] [username [args]]
+
+Options:
+  -c, --command COMMAND         pass COMMAND to the invoked shell
+  -h, --help                    muestra este mensaje de ayuda y termina
+  -, -l, --login                make the shell a login shell
+  -m, -p,
+  --preserve-environment        do not reset environment variables, and
+                                keep the same shell
+  -s, --shell SHELL             use SHELL instead of the default in passwd
+
+If no username is given, assume root.

@@ -1,0 +1,10 @@
+LoginGraceTime 30
+MaxAuthTries 3
+MaxSessions 3
+ClientAliveInterval 300
+ClientAliveCountMax 2
+PermitRootLogin no
+PasswordAuthentication yes
+AllowTcpForwarding no
+AllowUsers docente
+AllowUsers estudiante1

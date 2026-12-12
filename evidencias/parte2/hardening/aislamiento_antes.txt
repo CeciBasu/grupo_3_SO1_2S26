@@ -1,0 +1,11 @@
+drwxr-xr-x 5 docente     docente     4096 dic  9 19:10 /home/docente
+drwxr-xr-x 2 estudiante1 estudiante1 4096 nov 28 15:20 /home/estudiante1
+total 24
+drwxr-xr-x 4 docente docente 4096 nov 30 16:39 blfs
+-rw-rw-r-- 1 docente docente 1301 dic  7 16:54 evidencia-fluxbox.txt
+-rw-rw-r-- 1 docente docente 1320 dic  7 16:51 evidencia-twm2.txt
+-rw-rw-r-- 1 docente docente 1320 dic  7 16:43 evidencia-twm.txt
+postura_inicial/
+postura_inicial/20261128_1538/
+postura_inicial/20261128_1538/10_sshd_security.txt
+UMASK		022

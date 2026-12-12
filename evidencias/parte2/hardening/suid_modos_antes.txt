@@ -1,0 +1,14 @@
+4755 root:root /usr/bin/chage
+4755 root:root /usr/bin/chfn
+4755 root:root /usr/bin/chsh
+4755 root:root /usr/bin/gpasswd
+4755 root:root /usr/bin/newgrp
+4755 root:root /usr/bin/newuidmap
+4755 root:root /usr/bin/newgidmap
+4755 root:root /usr/bin/mount
+4755 root:root /usr/bin/umount
+4755 root:root /usr/bin/traceroute
+4755 root:root /usr/bin/ping6
+2755 root:tty /usr/bin/wall
+4711 root:root /usr/libexec/ssh-keysign
+4755 root:root /root/hardening/su.antes
