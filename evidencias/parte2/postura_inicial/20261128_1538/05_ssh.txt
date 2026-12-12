@@ -1,0 +1,16 @@
+== opciones clave de sshd ==
+Port 22
+LoginGraceTime 120
+MaxAuthTries 6
+ClientAliveInterval 0
+PermitRootLogin prohibit-password
+PubkeyAuthentication yes
+PasswordAuthentication yes
+X11Forwarding no
+PermitEmptyPasswords no
+AllowTcpForwarding yes
+LogLevel INFO
+
+== sshd_config sin comentarios ==
+AuthorizedKeysFile	.ssh/authorized_keys
+Subsystem	sftp	/usr/libexec/sftp-server

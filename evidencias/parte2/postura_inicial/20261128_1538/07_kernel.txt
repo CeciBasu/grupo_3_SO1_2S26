@@ -1,0 +1,16 @@
+== kernel ==
+Linux mi-lfs 7.1.8 #1 SMP PREEMPT_DYNAMIC Fri Nov 20 19:28:10 -03 2026 x86_64 GNU/Linux
+BOOT_IMAGE=/boot/vmlinuz-7.1.8-lfs-13.1-systemd root=PARTUUID=50d681fa-01 ro
+
+== parametros sysctl ==
+net.ipv4.ip_forward = 0
+net.ipv4.conf.all.accept_redirects = 1
+net.ipv4.conf.all.send_redirects = 1
+net.ipv4.conf.all.rp_filter = 0
+net.ipv4.tcp_syncookies = 1
+net.ipv4.icmp_echo_ignore_broadcasts = 1
+kernel.randomize_va_space = 2
+kernel.dmesg_restrict = 0
+kernel.kptr_restrict = 0
+fs.protected_symlinks = 1
+fs.protected_hardlinks = 1

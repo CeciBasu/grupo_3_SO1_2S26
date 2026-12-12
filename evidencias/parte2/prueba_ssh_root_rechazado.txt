@@ -1,0 +1,111 @@
+dic 12 10:00:19 mi-lfs sshd-session[1654]: WARNING: connection from 10.0.2.2 port 62357 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+dic 12 10:00:21 mi-lfs sshd-session[1654]: Failed password for docente from 10.0.2.2 port 62357 ssh2
+dic 12 10:00:23 mi-lfs sshd-session[1654]: Accepted password for docente from 10.0.2.2 port 62357 ssh2
+dic 12 10:00:45 mi-lfs systemd[1]: Stopping Servicio SSH de EduLFS...
+dic 12 10:00:45 mi-lfs sshd[245]: Received signal 15; terminating.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: Deactivated successfully.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: Unit process 1293 (sshd-session) remains running after unit stopped.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: Unit process 1295 (sshd-session) remains running after unit stopped.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: Unit process 1296 (bash) remains running after unit stopped.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: Unit process 1654 (sshd-session) remains running after unit stopped.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: Unit process 1656 (sshd-session) remains running after unit stopped.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: Unit process 1657 (bash) remains running after unit stopped.
+dic 12 10:00:45 mi-lfs systemd[1]: Stopped Servicio SSH de EduLFS.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: Consumed 11.958s CPU time over 48min 59.312s wall clock time, 31M memory peak.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: Found left-over process 1293 (sshd-session) in control group while starting unit. Ignoring.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: This usually indicates unclean termination of a previous run, or service implementation deficiencies.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: Found left-over process 1295 (sshd-session) in control group while starting unit. Ignoring.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: This usually indicates unclean termination of a previous run, or service implementation deficiencies.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: Found left-over process 1296 (bash) in control group while starting unit. Ignoring.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: This usually indicates unclean termination of a previous run, or service implementation deficiencies.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: Found left-over process 1654 (sshd-session) in control group while starting unit. Ignoring.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: This usually indicates unclean termination of a previous run, or service implementation deficiencies.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: Found left-over process 1656 (sshd-session) in control group while starting unit. Ignoring.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: This usually indicates unclean termination of a previous run, or service implementation deficiencies.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: Found left-over process 1657 (bash) in control group while starting unit. Ignoring.
+dic 12 10:00:45 mi-lfs systemd[1]: sshd.service: This usually indicates unclean termination of a previous run, or service implementation deficiencies.
+dic 12 10:00:46 mi-lfs systemd[1]: Starting Servicio SSH de EduLFS...
+dic 12 10:00:46 mi-lfs systemd[1]: sshd.service: Found left-over process 1293 (sshd-session) in control group while starting unit. Ignoring.
+dic 12 10:00:46 mi-lfs systemd[1]: sshd.service: This usually indicates unclean termination of a previous run, or service implementation deficiencies.
+dic 12 10:00:46 mi-lfs systemd[1]: sshd.service: Found left-over process 1295 (sshd-session) in control group while starting unit. Ignoring.
+dic 12 10:00:46 mi-lfs systemd[1]: sshd.service: This usually indicates unclean termination of a previous run, or service implementation deficiencies.
+dic 12 10:00:46 mi-lfs systemd[1]: sshd.service: Found left-over process 1296 (bash) in control group while starting unit. Ignoring.
+dic 12 10:00:46 mi-lfs systemd[1]: sshd.service: This usually indicates unclean termination of a previous run, or service implementation deficiencies.
+dic 12 10:00:46 mi-lfs systemd[1]: sshd.service: Found left-over process 1654 (sshd-session) in control group while starting unit. Ignoring.
+dic 12 10:00:46 mi-lfs systemd[1]: sshd.service: This usually indicates unclean termination of a previous run, or service implementation deficiencies.
+dic 12 10:00:46 mi-lfs systemd[1]: sshd.service: Found left-over process 1656 (sshd-session) in control group while starting unit. Ignoring.
+dic 12 10:00:46 mi-lfs systemd[1]: sshd.service: This usually indicates unclean termination of a previous run, or service implementation deficiencies.
+dic 12 10:00:46 mi-lfs systemd[1]: sshd.service: Found left-over process 1657 (bash) in control group while starting unit. Ignoring.
+dic 12 10:00:46 mi-lfs systemd[1]: sshd.service: This usually indicates unclean termination of a previous run, or service implementation deficiencies.
+dic 12 10:00:46 mi-lfs systemd[1]: Started Servicio SSH de EduLFS.
+dic 12 10:00:46 mi-lfs sshd[1797]: Server listening on 0.0.0.0 port 22.
+dic 12 10:00:46 mi-lfs sshd[1797]: Server listening on :: port 22.
+dic 12 10:02:25 mi-lfs sshd-session[2053]: WARNING: connection from 10.0.2.2 port 51155 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+dic 12 10:02:25 mi-lfs sshd-session[2053]: User root from 10.0.2.2 not allowed because not listed in AllowUsers
+dic 12 10:02:28 mi-lfs sshd-session[2053]: error: Could not get shadow information for NOUSER
+dic 12 10:02:28 mi-lfs sshd-session[2053]: Failed password for invalid user root from 10.0.2.2 port 51155 ssh2
+dic 12 10:02:30 mi-lfs sshd-session[2053]: Failed password for invalid user root from 10.0.2.2 port 51155 ssh2
+dic 12 10:02:31 mi-lfs sshd-session[2053]: error: maximum authentication attempts exceeded for invalid user root from 10.0.2.2 port 51155 ssh2 [preauth]
+dic 12 10:02:31 mi-lfs sshd-session[2053]: Disconnecting invalid user root 10.0.2.2 port 51155: Too many authentication failures [preauth]
+dic 12 10:02:31 mi-lfs sshd-session[2055]: WARNING: connection from 10.0.2.2 port 51156 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+dic 12 10:02:37 mi-lfs sshd-session[2055]: Failed password for estudiante1 from 10.0.2.2 port 51156 ssh2
+dic 12 10:02:40 mi-lfs sshd-session[2055]: Accepted password for estudiante1 from 10.0.2.2 port 51156 ssh2
+dic 12 10:02:44 mi-lfs sshd-session[2073]: WARNING: connection from 10.0.2.2 port 51157 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+dic 12 10:02:46 mi-lfs sshd-session[2073]: Failed password for docente from 10.0.2.2 port 51157 ssh2
+dic 12 10:02:47 mi-lfs sshd-session[2073]: Accepted password for docente from 10.0.2.2 port 51157 ssh2
+dic 12 10:02:56 mi-lfs sudo[2096]:  docente : TTY=pts/3 ; PWD=/home/docente ; USER=root ; COMMAND=/usr/bin/whoami
+dic 12 10:03:09 mi-lfs sshd-session[2076]: Received disconnect from 10.0.2.2 port 51157:11: disconnected by user
+dic 12 10:03:09 mi-lfs sshd-session[2076]: Disconnected from user docente 10.0.2.2 port 51157
+dic 12 10:03:10 mi-lfs sshd-session[2116]: WARNING: connection from 10.0.2.2 port 51159 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+dic 12 10:03:13 mi-lfs sshd-session[2116]: Accepted password for estudiante1 from 10.0.2.2 port 51159 ssh2
+dic 12 10:03:29 mi-lfs sshd[1797]: Received signal 15; terminating.
+dic 12 10:03:29 mi-lfs systemd[1]: Stopping Servicio SSH de EduLFS...
+dic 12 10:03:29 mi-lfs systemd[1]: sshd.service: Deactivated successfully.
+dic 12 10:03:29 mi-lfs systemd[1]: sshd.service: Unit process 1293 (sshd-session) remains running after unit stopped.
+dic 12 10:03:29 mi-lfs systemd[1]: sshd.service: Unit process 1295 (sshd-session) remains running after unit stopped.
+dic 12 10:03:29 mi-lfs systemd[1]: sshd.service: Unit process 1296 (bash) remains running after unit stopped.
+dic 12 10:03:29 mi-lfs systemd[1]: sshd.service: Unit process 1654 (sshd-session) remains running after unit stopped.
+dic 12 10:03:29 mi-lfs systemd[1]: sshd.service: Unit process 1656 (sshd-session) remains running after unit stopped.
+dic 12 10:03:29 mi-lfs systemd[1]: sshd.service: Unit process 1657 (bash) remains running after unit stopped.
+dic 12 10:03:29 mi-lfs systemd[1]: sshd.service: Unit process 2116 (sshd-session) remains running after unit stopped.
+dic 12 10:03:29 mi-lfs systemd[1]: sshd.service: Unit process 2120 (sshd-session) remains running after unit stopped.
+dic 12 10:03:29 mi-lfs systemd[1]: sshd.service: Unit process 2122 (bash) remains running after unit stopped.
+dic 12 10:03:29 mi-lfs systemd[1]: Stopped Servicio SSH de EduLFS.
+dic 12 10:03:29 mi-lfs systemd[1]: sshd.service: Consumed 3.568s CPU time over 2min 43.863s wall clock time, 40.7M memory peak.
+dic 12 10:03:35 mi-lfs sshd-session[2120]: Received disconnect from 10.0.2.2 port 51159:11: disconnected by user
+dic 12 10:03:35 mi-lfs sshd-session[2120]: Disconnected from user estudiante1 10.0.2.2 port 51159
+-- Boot 1381d7814785413381e043c644b93b7e --
+dic 12 10:04:39 mi-lfs systemd[1]: Starting Servicio SSH de EduLFS...
+dic 12 10:04:40 mi-lfs systemd[1]: Started Servicio SSH de EduLFS.
+dic 12 10:04:40 mi-lfs sshd[254]: Server listening on 0.0.0.0 port 22.
+dic 12 10:04:40 mi-lfs sshd[254]: Server listening on :: port 22.
+dic 12 10:04:33 mi-lfs sshd-session[268]: WARNING: connection from 10.0.2.2 port 51166 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+dic 12 10:04:35 mi-lfs sshd-session[268]: Accepted password for docente from 10.0.2.2 port 51166 ssh2
+dic 12 10:04:38 mi-lfs su[291]: No passwd entry for user 'aplicar_hardening.sh'
+dic 12 10:04:38 mi-lfs su[291]: FAILED su for aplicar_hardening.sh by docente
+dic 12 10:04:38 mi-lfs su[291]: - /dev/pts/0 docente:aplicar_hardening.sh
+dic 12 10:04:41 mi-lfs su[302]: Successful su for root by docente
+dic 12 10:04:41 mi-lfs su[302]: + /dev/pts/0 docente:root
+dic 12 10:04:41 mi-lfs su[302]: pam_unix(su:session): session opened for user root(uid=0) by docente(uid=1000)
+dic 12 10:06:14 mi-lfs sshd-session[580]: WARNING: connection from 10.0.2.2 port 56576 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+dic 12 10:06:17 mi-lfs sshd-session[580]: Accepted password for estudiante1 from 10.0.2.2 port 56576 ssh2
+dic 12 10:06:20 mi-lfs sshd-session[582]: Received disconnect from 10.0.2.2 port 56576:11: disconnected by user
+dic 12 10:06:20 mi-lfs sshd-session[582]: Disconnected from user estudiante1 10.0.2.2 port 56576
+dic 12 10:06:59 mi-lfs sshd-session[617]: WARNING: connection from 10.0.2.2 port 56577 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+dic 12 10:07:00 mi-lfs sshd-session[617]: Accepted password for docente from 10.0.2.2 port 56577 ssh2
+dic 12 10:07:08 mi-lfs sudo[639]:  docente : TTY=pts/1 ; PWD=/home/docente ; USER=root ; COMMAND=/usr/bin/whoami
+dic 12 10:07:09 mi-lfs sshd-session[619]: Received disconnect from 10.0.2.2 port 56577:11: disconnected by user
+dic 12 10:07:09 mi-lfs sshd-session[619]: Disconnected from user docente 10.0.2.2 port 56577
+dic 12 10:08:11 mi-lfs sshd-session[651]: WARNING: connection from 10.0.2.2 port 54062 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+dic 12 10:08:13 mi-lfs sshd-session[651]: Failed password for docente from 10.0.2.2 port 54062 ssh2
+dic 12 10:08:14 mi-lfs sshd-session[651]: Failed password for docente from 10.0.2.2 port 54062 ssh2
+dic 12 10:08:15 mi-lfs sshd-session[651]: error: maximum authentication attempts exceeded for docente from 10.0.2.2 port 54062 ssh2 [preauth]
+dic 12 10:08:15 mi-lfs sshd-session[651]: Disconnecting authenticating user docente 10.0.2.2 port 54062: Too many authentication failures [preauth]
+dic 12 10:08:18 mi-lfs sshd-session[653]: WARNING: connection from 10.0.2.2 port 54063 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+dic 12 10:08:20 mi-lfs sshd-session[653]: Accepted password for docente from 10.0.2.2 port 54063 ssh2
+dic 12 10:08:28 mi-lfs sudo[685]:  docente : TTY=pts/1 ; PWD=/home/docente ; USER=root ; COMMAND=/usr/bin/cp -r /root/auditoria /home/docente/auditoria_script
+dic 12 10:08:28 mi-lfs sudo[693]:  docente : TTY=pts/1 ; PWD=/home/docente ; USER=root ; COMMAND=/usr/bin/chown -R docente:docente /home/docente/auditoria_script
+dic 12 10:08:28 mi-lfs sudo[701]:  docente : TTY=pts/1 ; PWD=/home/docente ; USER=root ; COMMAND=/usr/bin/journalctl -u sshd --since '2026-12-12 10:00' --no-pager
+dic 12 10:08:41 mi-lfs sudo[723]:  docente : TTY=pts/1 ; PWD=/home/docente ; USER=root ; COMMAND=/usr/bin/cp -r /root/auditoria /home/docente/auditoria_script
+dic 12 10:08:45 mi-lfs sudo[735]:  docente : TTY=pts/1 ; PWD=/home/docente ; USER=root ; COMMAND=/usr/bin/chown -R docente:docente /home/docente/auditoria_script
+dic 12 10:08:49 mi-lfs sudo[747]:  docente : TTY=pts/1 ; PWD=/home/docente ; USER=root ; COMMAND=/usr/bin/journalctl -u sshd --since '2026-12-12 10:00' --no-pager

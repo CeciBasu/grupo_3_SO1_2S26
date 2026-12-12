@@ -1,0 +1,26 @@
+== diario persistente? ==
+drwxr-sr-x+ 3 root systemd-journal 4096 nov 21 19:53 /var/log/journal
+
+== arranques registrados ==
+IDX BOOT ID                          FIRST ENTRY                 LAST ENTRY
+ -4 20e2a29797ee4d548655467ec2e2d798 Sat 2026-11-21 19:53:30 -03 Sat 2026-11-21 20:00:09 -03
+ -3 0da7a3ff51ea4cf5ade54a3898fdfbbb Sat 2026-11-21 20:01:17 -03 Sat 2026-11-21 20:08:22 -03
+ -2 1bc8a9e96031430da32886273e1a2841 Sat 2026-11-28 11:07:30 -03 Sat 2026-11-28 11:22:25 -03
+ -1 fca00d1322cc43dcb8d76f2f558e2dc9 Sat 2026-11-28 11:28:14 -03 Sat 2026-11-28 15:31:18 -03
+  0 80629f385f0648ab84f6c88f99837303 Sat 2026-11-28 15:33:20 -03 Sat 2026-11-28 15:33:41 -03
+
+== uso de disco del diario ==
+Archived and active journals take up 47.7M in the file system.
+
+== journald.conf ==
+[Journal]
+
+== /var/log ==
+total 44
+-rw-rw----  1 root utmp              1152 nov 21 19:56 btmp
+-rw-r--r--  1 root root                 0 nov  2 18:40 faillog
+drwxr-sr-x+ 3 root systemd-journal   4096 nov 21 19:53 journal
+-rw-rw-r--  1 root utmp            292292 nov 28 15:33 lastlog
+drwx------  2 root root              4096 nov 21 19:53 private
+lrwxrwxrwx  1 root root                45 nov 21 19:53 README -> ../../usr/share/doc/systemd-261.2/README.logs
+-rw-rw-r--  1 root utmp             18048 nov 28 15:33 wtmp

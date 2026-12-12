@@ -1,0 +1,10 @@
+# auditar.sh version=1.1 modo=final fecha=2026-12-12 10:00:49 -0300 kernel=7.1.8-gfx host=mi-lfs
+CAT-SSH-01	PASS	Root sin acceso remoto directo	PermitRootLogin no	La configuracion efectiva impide el login directo de root
+CAT-SSH-03	PASS	Acceso remoto limitado	AllowUsers=(docente estudiante1) MaxAuthTries=3 LoginGraceTime=30 MaxSessions=3 ClientAlive=300/2 TcpForwarding=no	SSH restringe usuarios y aplica limites de autenticacion y sesion. La prueba de rechazo se documenta en el plan de pruebas
+CAT-IDN-04	PASS	Escalada de privilegios controlada	su modo 4750 propietario root:wheel	Solo el grupo wheel puede ejecutar su (objetivo 4750 root:wheel)
+CAT-PER-03	PASS	Inventario SUID/SGID	6 binarios con SUID/SGID	Todos los binarios SUID/SGID estan en la lista justificada
+CAT-RED-01	PASS	Puertos autorizados	6 sockets, todos autorizados (22/sshd y 53 local de systemd-resolved)	Los puertos en escucha coinciden con los servicios autorizados y sus procesos
+CAT-RED-02	PASS	Parametros de red del kernel	valores correctos en all, default e interfaces; persistentes en /etc/sysctl.d	El kernel no acepta redirecciones ni rutas de origen, usa rp_filter estricto y SYN cookies
+PROP-PERFIL-01	PASS	Aislamiento de sshd.service	ProtectProc=invisible; puntaje 7.6	El servicio corre con sandbox y las sesiones solo ven sus propios procesos
+PROP-PERFIL-02	PASS	Estudiantes aislados entre si	2 homes en 700; HOME_MODE=0700	Los homes existentes y los futuros quedan inaccesibles para otros usuarios
+# resumen PASS=8 FAIL=0 WARN=0

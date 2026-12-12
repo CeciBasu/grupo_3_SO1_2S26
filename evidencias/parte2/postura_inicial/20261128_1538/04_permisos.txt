@@ -1,0 +1,36 @@
+== archivos sensibles ==
+ls: no se puede acceder a '/etc/sudoers': No existe el fichero o el directorio
+-rw-r--r-- 1 root root  557 nov 28 15:20 /etc/group
+-rw-r--r-- 1 root root 1011 nov 28 15:20 /etc/passwd
+-r-------- 1 root root  667 nov 28 15:21 /etc/shadow
+-rw-r--r-- 1 root root 3322 nov 28 15:17 /etc/ssh/sshd_config
+
+== carpetas clave ==
+drwxr-xr-x 4 root        root        4096 nov 28 15:17 /etc/ssh
+drwxr-xr-x 2 docente     docente     4096 nov 28 15:31 /home/docente
+drwxr-xr-x 2 estudiante1 estudiante1 4096 nov 28 15:20 /home/estudiante1
+drwxr-x--- 5 root        root        4096 nov 28 15:38 /root
+drwxrwxrwt 7 root        root         140 nov 28 15:33 /tmp
+drwxr-xr-x 4 root        root        4096 nov 21 19:53 /var/log
+
+== SUID ==
+/usr/libexec/dbus-daemon-launch-helper
+/usr/libexec/ssh-keysign
+/usr/bin/chage
+/usr/bin/gpasswd
+/usr/bin/passwd
+/usr/bin/su
+/usr/bin/traceroute
+/usr/bin/newgidmap
+/usr/bin/newgrp
+/usr/bin/ping6
+/usr/bin/mount
+/usr/bin/chsh
+/usr/bin/umount
+/usr/bin/ping
+/usr/bin/newuidmap
+/usr/bin/chfn
+
+== archivos escribibles por todos ==
+
+== directorios escribibles por todos sin sticky ==
