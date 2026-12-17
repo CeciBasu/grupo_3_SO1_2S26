@@ -14,7 +14,7 @@
 | CAT-PER-03 - Inventario SUID/SGID | PASS | 6 binarios con SUID/SGID | Todos los binarios SUID/SGID estan en la lista justificada |
 | CAT-RED-01 - Puertos autorizados | PASS | 6 sockets, todos autorizados (22/sshd y 53 local de systemd-resolved) | Los puertos en escucha coinciden con los servicios autorizados y sus procesos |
 | CAT-RED-02 - Parametros de red del kernel | PASS | valores correctos en all, default e interfaces; persistentes en /etc/sysctl.d | El kernel no acepta redirecciones ni rutas de origen, usa rp_filter estricto y SYN cookies |
-| PROP-PERFIL-01 - Aislamiento de sshd.service | PASS | ProtectProc=invisible; puntaje 7.6 | El servicio corre con sandbox y las sesiones solo ven sus propios procesos |
-| PROP-PERFIL-02 - Estudiantes aislados entre si | PASS | 2 homes en 700; HOME_MODE=0700 | Los homes existentes y los futuros quedan inaccesibles para otros usuarios |
+| PROP-EDU-01 - Aislamiento de sshd.service | PASS | ProtectProc=invisible; puntaje 7.6 | El servicio corre con sandbox y las sesiones solo ven sus propios procesos |
+| PROP-EDU-02 - Estudiantes aislados entre si | PASS | 2 homes en 700; HOME_MODE=0700 | Los homes existentes y los futuros quedan inaccesibles para otros usuarios |
 
 Resumen: PASS=8 FAIL=0 WARN=0

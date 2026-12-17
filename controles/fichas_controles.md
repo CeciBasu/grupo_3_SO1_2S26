@@ -47,7 +47,7 @@ Convenciones: las evidencias están en `/root/hardening/`. Salvo que se indique 
 - **Evidencia:** `su_antes.txt` (4755 root:root) y `su_despues.txt` (4750 root:wheel; `estudiante1` recibe "Permiso denegado" y `docente` puede ejecutarlo).
 - **Adaptación a LFS:** se restringió `su` por permisos del archivo (`root:wheel`, modo `4750`), porque en este LFS no se configuró `pam_wheel` para `su`. `sudo` ya estaba limitado al grupo `wheel`.
 
-## 4. PROP-PERFIL-02 - Estudiantes aislados entre sí (control propio)
+## 4. PROP-EDU-02 - Estudiantes aislados entre sí (control propio)
 
 - **Aplicabilidad y riesgo:** en el perfil educativo conviven varios estudiantes en el mismo sistema. Si los homes son legibles por todos, un estudiante puede ver los trabajos de otro y los archivos del docente.
 - **Condición esperada:** todos los homes con modo `700`; `HOME_MODE 0700` en `/etc/login.defs` para que los usuarios nuevos nazcan igual.
@@ -101,7 +101,7 @@ Convenciones: las evidencias están en `/root/hardening/`. Salvo que se indique 
 - **Evidencia:** `puertos_antes.txt` (12 sockets) y `puertos_despues.txt` (6); la resolución de nombres sigue funcionando (`getent hosts`).
 - **Adaptación a LFS:** este LFS no tiene firewall (CAT-RED-03 quedó fuera de alcance), por lo que el control se resolvió cerrando los servicios innecesarios: `LLMNR=no` y `MulticastDNS=no` en `systemd-resolved`.
 
-## 8. PROP-PERFIL-01 - Aislamiento de sshd.service (control propio)
+## 8. PROP-EDU-01 - Aislamiento de sshd.service (control propio)
 
 - **Aplicabilidad y riesgo:** `sshd` es el único servicio expuesto y corre como root. Si se compromete, el sandbox de systemd limita lo que puede ver y modificar. Además, las sesiones de los estudiantes heredan el aislamiento y no pueden ver los procesos de otros.
 - **Condición esperada:** drop-in `/etc/systemd/system/sshd.service.d/10-sandbox.conf` con `UMask=0027`, `ProtectHostname`, `ProtectClock`, `ProtectKernelModules`, `ProtectControlGroups`, `ProtectProc=invisible` y `ProtectKernelLogs`; puntaje de `systemd-analyze security` de 8.0 o menos.

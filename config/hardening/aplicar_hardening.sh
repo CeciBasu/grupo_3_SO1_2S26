@@ -4,7 +4,7 @@
 # Es independiente de auditar.sh (la auditoria no modifica nada; este script si).
 # Cubre los 8 controles y el ajuste de longitud minima de contrasenas:
 #   CAT-SSH-01, CAT-SSH-03, CAT-IDN-04, CAT-PER-03, CAT-RED-01, CAT-RED-02,
-#   PROP-PERFIL-01, PROP-PERFIL-02  (+ minlen=8 en PAM)
+#   PROP-EDU-01, PROP-EDU-02  (+ minlen=8 en PAM)
 #
 # Uso (como root):
 #   aplicar_hardening.sh --aplicar     aplica las medidas (con respaldo previo)
@@ -82,13 +82,13 @@ hardening_su() {
     info OK "su con modo 4750 root:wheel (CAT-IDN-04)"
 }
 
-# ---- PROP-PERFIL-02 ----
+# ---- PROP-EDU-02 ----
 hardening_homes() {
     local d
     while IFS= read -r d; do chmod 700 "$d"; done < <(find /home -mindepth 1 -maxdepth 1 -type d ! -name 'lost+found')
     sed -i '/^HOME_MODE/d' /etc/login.defs
     echo "HOME_MODE 0700" >> /etc/login.defs
-    info OK "homes en 700 y HOME_MODE 0700 (PROP-PERFIL-02)"
+    info OK "homes en 700 y HOME_MODE 0700 (PROP-EDU-02)"
 }
 
 # ---- CAT-PER-03 ----
@@ -147,7 +147,7 @@ EOF
     info OK "mDNS y LLMNR desactivados (CAT-RED-01)"
 }
 
-# ---- PROP-PERFIL-01 ----
+# ---- PROP-EDU-01 ----
 hardening_sandbox() {
     mkdir -p /etc/systemd/system/sshd.service.d
     cat > /etc/systemd/system/sshd.service.d/10-sandbox.conf << "EOF"
@@ -163,7 +163,7 @@ EOF
     systemctl daemon-reload
     /usr/sbin/sshd -t || fallo "sshd -t fallo; no se reinicia sshd"
     systemctl restart sshd
-    info OK "sandbox de sshd.service aplicado (PROP-PERFIL-01)"
+    info OK "sandbox de sshd.service aplicado (PROP-EDU-01)"
 }
 
 # ---- Hallazgo H9: longitud minima de contrasenas ----

@@ -25,8 +25,8 @@ LC_ALL=C
 export LC_ALL
 
 # ---- Parametros del perfil (ajustar aqui si cambia algo) ----
-ID_P1="PROP-PERFIL-01"          # aislamiento de sshd.service
-ID_P2="PROP-PERFIL-02"          # estudiantes aislados entre si
+ID_P1="PROP-EDU-01"          # aislamiento de sshd.service
+ID_P2="PROP-EDU-02"          # estudiantes aislados entre si
 DIR="${AUDITAR_DIR:-/root/auditoria}"
 USUARIOS_SSH="docente estudiante1"
 SUID_AUTORIZADOS="/usr/bin/passwd
@@ -134,7 +134,7 @@ c_idn04() {
     fi
 }
 
-# ---- PROP-PERFIL-02: Estudiantes aislados entre si ----
+# ---- PROP-EDU-02: Estudiantes aislados entre si ----
 c_perfil02() {
     local id="$ID_P2" nom="Estudiantes aislados entre si" d m malos="" n=0 hm
     if [ ! -r /etc/login.defs ]; then
@@ -265,7 +265,7 @@ c_red01() {
     fi
 }
 
-# ---- PROP-PERFIL-01: Aislamiento de sshd.service ----
+# ---- PROP-EDU-01: Aislamiento de sshd.service ----
 c_perfil01() {
     local id="$ID_P1" nom="Aislamiento de sshd.service" score pp
     if ! command -v systemd-analyze >/dev/null 2>&1; then

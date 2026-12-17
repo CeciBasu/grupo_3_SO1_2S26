@@ -60,8 +60,8 @@ Seis del catálogo de la cátedra y dos propios. Los identificadores son los mis
 | CAT-PER-03 | Inventario SUID/SGID |
 | CAT-RED-01 | Puertos autorizados |
 | CAT-RED-02 | Parámetros de red del kernel |
-| PROP-PERFIL-01 | Aislamiento de `sshd.service` (propio) |
-| PROP-PERFIL-02 | Estudiantes aislados entre sí (propio) |
+| PROP-EDU-01 | Aislamiento de `sshd.service` (propio) |
+| PROP-EDU-02 | Estudiantes aislados entre sí (propio) |
 
 ## Cómo usar la herramienta de auditoría
 
