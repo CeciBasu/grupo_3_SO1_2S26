@@ -1,0 +1,18 @@
+jue 17 dic 2026 16:55:53 -03
+2026-12-17 16:05:46
+7.1.8-gfx
+    PID COMMAND         COMMAND
+      1 systemd         /sbin/init
+/usr/lib/systemd/systemd
+TARGET SOURCE    FSTYPE OPTIONS
+/      /dev/sda1 ext4   rw,relatime
+NAME   FSTYPE      FSVER            LABEL                 UUID                                   FSAVAIL FSUSE% MOUNTPOINTS
+sda                                                                                                             
+└─sda1 ext4        1.0              LFS                   57f1ff7d-a6e9-4644-943a-764f2767b6f5     18,5G    32% /
+sdb                                                                                                             
+├─sdb1                                                                                                          
+├─sdb2 xfs                                                dac1e02f-3c40-46a9-8260-e2a37cbec660                  
+└─sdb3 LVM2_member LVM2 001                               YcseRD-QoNl-F89I-Eelm-0d0H-YeDM-eC0Nqh                
+sr0    iso9660     Joliet Extension Rocky-10-2-x86_64-dvd 2026-05-26-21-32-17-00                                
+Startup finished in 5.562s (kernel) + 1min 9.250s (userspace) = 1min 14.812s 
+graphical.target reached after 6.099s in userspace.

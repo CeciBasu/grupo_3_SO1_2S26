@@ -1,0 +1,96 @@
+# Begin /etc/fstab
+
+# file system            mount-point  type     options             dump  fsck
+#                                                                        order
+
+PARTUUID=50d681fa-01     /            ext4     defaults            1     1
+
+# End /etc/fstab
+TARGET                                                         SOURCE                                              FSTYPE      OPTIONS
+/                                                              /dev/sda1                                           ext4        rw,relatime
+├─/dev                                                         devtmpfs                                            devtmpfs    rw,relatime,size=4066204k,nr_inodes=1016551,mode=755
+│ ├─/dev/shm                                                   tmpfs                                               tmpfs       rw,nosuid,nodev
+│ ├─/dev/pts                                                   devpts                                              devpts      rw,nosuid,noexec,relatime,gid=5,mode=600,ptmxmode=000
+│ ├─/dev/mqueue                                                mqueue                                              mqueue      rw,nosuid,nodev,noexec,relatime
+│ ├─/dev/hugepages                                             hugetlbfs                                           hugetlbfs   rw,nosuid,nodev,relatime,pagesize=2M
+│ └─/dev/kmsg                                                  tmpfs[/systemd/inaccessible/chr]                    tmpfs       ro,nosuid,nodev,noexec,size=1627784k,nr_inodes=819200,mode=755
+├─/sys                                                         sysfs                                               sysfs       rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/fs/cgroup                                             cgroup2                                             cgroup2     ro,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot,memory_hugetlb_accounting
+│ │ └─/sys/fs/cgroup/system.slice/sshd.service/memory.pressure cgroup2[/system.slice/sshd.service/memory.pressure] cgroup2     rw,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot,memory_hugetlb_accounting
+│ ├─/sys/kernel/debug                                          debugfs                                             debugfs     rw,nosuid,nodev,noexec,relatime
+│ └─/sys/kernel/tracing                                        tracefs                                             tracefs     rw,nosuid,nodev,noexec,relatime
+├─/run                                                         tmpfs                                               tmpfs       rw,nosuid,nodev,size=1627784k,nr_inodes=819200,mode=755
+│ ├─/run/credentials/getty@tty1.service                        none                                                tmpfs       ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,noswap
+│ └─/run/credentials                                           tmpfs[/systemd/inaccessible/dir]                    tmpfs       ro,nosuid,nodev,noexec,size=1627784k,nr_inodes=819200,mode=755
+├─/usr/lib/modules                                             tmpfs[/systemd/inaccessible/dir]                    tmpfs       ro,nosuid,nodev,noexec,size=1627784k,nr_inodes=819200,mode=755
+├─/tmp                                                         tmpfs                                               tmpfs       rw,nosuid,nodev,nr_inodes=1048576
+└─/proc                                                        proc                                                proc        rw,nosuid,nodev,noexec,relatime,hidepid=invisible
+  ├─/proc/sys/fs/binfmt_misc                                   binfmt_misc                                         binfmt_misc rw,nosuid,nodev,noexec,relatime
+  ├─/proc/kmsg                                                 tmpfs[/systemd/inaccessible/reg]                    tmpfs       ro,nosuid,nodev,noexec,size=1627784k,nr_inodes=819200,mode=755
+  ├─/proc/sys/kernel/domainname                                proc[/sys/kernel/domainname]                        proc        ro,nosuid,nodev,noexec,relatime,hidepid=invisible
+  └─/proc/sys/kernel/hostname                                  proc[/sys/kernel/hostname]                          proc        ro,nosuid,nodev,noexec,relatime,hidepid=invisible
+S.ficheros     Tamaño Usados  Disp Uso% Montado en
+/dev/root         30G   9,4G   19G  34% /
+devtmpfs         3,9G      0  3,9G   0% /dev
+tmpfs            3,9G      0  3,9G   0% /dev/shm
+tmpfs            1,6G   500K  1,6G   1% /run
+tmpfs            3,9G      0  3,9G   0% /tmp
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.1  25932 14944 ?        Ss   16:05   0:03 /sbin/init
+root           2  0.0  0.0      0     0 ?        S    16:05   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    16:05   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   16:05   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   16:05   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   16:05   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   16:05   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   16:05   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   16:05   0:00 [kworker/0:0H-kblockd]
+root          12  0.0  0.0      0     0 ?        I    16:05   0:00 [kworker/u16:0-ipv6_addrconf]
+root          13  0.0  0.0      0     0 ?        I<   16:05   0:00 [kworker/R-mm_percpu_wq]
+root          14  0.0  0.0      0     0 ?        S    16:05   0:00 [ksoftirqd/0]
+root          15  0.1  0.0      0     0 ?        I    16:05   0:03 [rcu_preempt]
+root          16  0.0  0.0      0     0 ?        S    16:05   0:00 [rcu_exp_par_gp_kthread_worker/0]
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP group default qlen 1000
+    link/ether 08:00:27:51:0b:43 brd ff:ff:ff:ff:ff:ff
+    inet 10.0.2.15/24 metric 1024 brd 10.0.2.255 scope global dynamic eth0
+       valid_lft 83398sec preferred_lft 83398sec
+    inet6 fd17:625c:f037:2:a00:27ff:fe51:b43/64 scope global dynamic mngtmpaddr noprefixroute 
+       valid_lft 86113sec preferred_lft 14113sec
+    inet6 fe80::a00:27ff:fe51:b43/64 scope link proto kernel_ll 
+       valid_lft forever preferred_lft forever
+3: eth1: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/ether 08:00:27:f9:d8:66 brd ff:ff:ff:ff:ff:ff
+default via 10.0.2.2 dev eth0 proto dhcp src 10.0.2.15 metric 1024 
+10.0.2.0/24 dev eth0 proto kernel scope link src 10.0.2.15 metric 1024 
+10.0.2.2 dev eth0 proto dhcp scope link src 10.0.2.15 metric 1024 
+192.168.100.1 via 10.0.2.2 dev eth0 proto dhcp src 10.0.2.15 metric 1024 
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+LISTEN 0      0            0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=257,fd=6))
+LISTEN 0      0         127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=156,fd=19))
+LISTEN 0      0         127.0.0.53:53        0.0.0.0:*    users:(("systemd-resolve",pid=156,fd=17))
+LISTEN 0      0                  *:22              *:*    users:(("sshd",pid=257,fd=7))
+  UNIT                        LOAD   ACTIVE SUB     DESCRIPTION
+  dbus.service                loaded active running D-Bus System Message Bus
+  getty@tty1.service          loaded active running Getty on tty1
+  sshd.service                loaded active running Servicio SSH de EduLFS
+  systemd-journald.service    loaded active running Journal Service
+  systemd-logind.service      loaded active running User Login Management
+  systemd-networkd.service    loaded active running Network Management
+  systemd-nsresourced.service loaded active running Namespace Resource Manager
+  systemd-oomd.service        loaded active running Userspace Out-Of-Memory (OOM) Killer
+  systemd-resolved.service    loaded active running Network Name Resolution
+  systemd-timesyncd.service   loaded active running Network Time Synchronization
+  systemd-udevd.service       loaded active running Rule-based Manager for Device Events and Files
+  systemd-userdbd.service     loaded active running User Database Manager
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+12 loaded units listed.
