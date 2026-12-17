@@ -1,0 +1,23 @@
+FragmentPath=/etc/systemd/system/sshd.service
+DropInPaths=/etc/systemd/system/sshd.service.d/10-sandbox.conf
+MainPID=257
+dic 17 16:05:58 mi-lfs systemd[1]: Started Servicio SSH de EduLFS.
+dic 17 16:05:58 mi-lfs sshd[257]: Server listening on 0.0.0.0 port 22.
+dic 17 16:05:58 mi-lfs sshd[257]: Server listening on :: port 22.
+dic 17 16:06:47 mi-lfs sshd-session[5443]: WARNING: connection from 10.0.2.2 port 57502 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+dic 17 16:06:49 mi-lfs sshd-session[5443]: Accepted password for docente from 10.0.2.2 port 57502 ssh2
+dic 17 16:18:47 mi-lfs sshd-session[7141]: WARNING: connection from 10.0.2.2 port 61771 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+dic 17 16:18:53 mi-lfs sshd-session[7141]: Accepted password for docente from 10.0.2.2 port 61771 ssh2
+dic 17 16:18:53 mi-lfs sshd-session[7143]: Received disconnect from 10.0.2.2 port 61771:11: disconnected by user
+dic 17 16:18:53 mi-lfs sshd-session[7143]: Disconnected from user docente 10.0.2.2 port 61771
+dic 17 16:20:25 mi-lfs sshd-session[7150]: WARNING: connection from 10.0.2.2 port 58099 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+dic 17 16:20:30 mi-lfs sshd-session[7150]: Accepted password for docente from 10.0.2.2 port 58099 ssh2
+dic 17 16:22:02 mi-lfs sshd-session[7166]: WARNING: connection from 10.0.2.2 port 49380 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+dic 17 16:22:07 mi-lfs sshd-session[7166]: Accepted password for docente from 10.0.2.2 port 49380 ssh2
+dic 17 16:22:07 mi-lfs sshd-session[7168]: Received disconnect from 10.0.2.2 port 49380:11: disconnected by user
+dic 17 16:22:07 mi-lfs sshd-session[7168]: Disconnected from user docente 10.0.2.2 port 49380
+dic 17 16:31:47 mi-lfs sshd-session[5821]: Received disconnect from 10.0.2.2 port 57502:11: disconnected by user
+dic 17 16:31:47 mi-lfs sshd-session[5821]: Disconnected from user docente 10.0.2.2 port 57502
+dic 17 16:55:28 mi-lfs sshd-session[7275]: WARNING: connection from 10.0.2.2 port 54704 is not using a post-quantum key exchange algorithm: "curve25519-sha256" [preauth]
+dic 17 16:55:29 mi-lfs sshd-session[7275]: Accepted password for docente from 10.0.2.2 port 54704 ssh2
+dic 17 16:55:48 mi-lfs sudo[7307]:  docente : TTY=pts/0 ; PWD=/root ; USER=root ; COMMAND=/bin/bash

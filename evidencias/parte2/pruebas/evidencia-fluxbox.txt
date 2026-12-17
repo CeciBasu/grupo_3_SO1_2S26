@@ -1,0 +1,17 @@
+lun 07 dic 2026 16:54:41 -03
+7.1.8-gfx
+               total       usado       libre  compartido   búf/caché  disponible
+Mem:           7,8Gi       281Mi       6,9Gi       528Ki       644Mi       7,5Gi
+Inter:            0B          0B          0B
+S.ficheros     Tamaño Usados  Disp Uso% Montado en
+/dev/root         30G   9,3G   19G  34% /
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+docente     6867  1.1  1.3 373684 111692 tty1    Sl   16:53   0:01 /usr/bin/X :0 vt1 -keeptty -auth /home/docente/.serverauth.6847
+root           1  0.1  0.1  25824 14892 ?        Ss   16:35   0:01 /sbin/init
+root         123  0.0  0.1  42492 14144 ?        Ss   16:35   0:00 /usr/lib/systemd/systemd-journald
+systemd+     155  0.0  0.1  20060 13664 ?        Ss   16:35   0:00 /usr/lib/systemd/systemd-resolved
+root         166  0.0  0.1  35496 11460 ?        Ss   16:35   0:00 /usr/lib/systemd/systemd-udevd
+docente     6872  0.2  0.1  42408 11144 tty1     S    16:53   0:00 fluxbox
+docente      412  0.0  0.1  16296 10988 ?        Ss   16:42   0:00 /usr/lib/systemd/systemd --user
+root         261  0.0  0.1  13568 10456 ?        Ss   16:35   0:00 sshd-session: docente [postauth]
+systemd+     196  0.0  0.1  14476  9752 ?        Ss   16:35   0:00 /usr/lib/systemd/systemd-networkd

@@ -1,0 +1,72 @@
+PRU-03 - VERIFICACION DEL ENTORNO GRAFICO
+Fecha:
+jue 17 dic 2026 18:49:50 -03
+
+===== SISTEMA =====
+mi-lfs
+NAME="Linux From Scratch"
+VERSION="13.1-systemd"
+ID=lfs
+PRETTY_NAME="Linux From Scratch 13.1-systemd"
+VERSION_CODENAME="mi-lfs"
+HOME_URL="https://www.linuxfromscratch.org/lfs/"
+RELEASE_TYPE="stable"
+
+===== PROCESOS GRAFICOS =====
+7633 /bin/sh /usr/bin/startx
+7652 xinit /home/docente/.xinitrc -- /usr/bin/X :0 vt1 -keeptty -auth /home/docente/.serverauth.7633
+7653 /usr/bin/X :0 vt1 -keeptty -auth /home/docente/.serverauth.7633
+7657 sh /home/docente/.xinitrc
+7658 fluxbox
+
+===== MEMORIA =====
+               total       usado       libre  compartido   búf/caché  disponible
+Mem:           7,8Gi       285Mi       6,8Gi       528Ki       800Mi       7,5Gi
+Inter:            0B          0B          0B
+
+===== CONSUMO DE PROCESOS =====
+    PID USER     %MEM %CPU   RSS COMMAND         COMMAND
+   7653 docente   1.4  0.0 114060 X              /usr/bin/X :0 vt1 -keeptty -auth /home/docente/.serverauth.7633
+   7658 docente   0.1  0.0 11460 fluxbox         fluxbox
+   8164 docente   0.1  0.0 11016 xterm           xterm
+   7971 docente   0.0  0.0  5016 bash            -bash
+   8165 docente   0.0  0.0  4972 bash            bash
+   7605 docente   0.0  0.0  4724 bash            -bash
+   8641 docente   0.0  100  4140 ps              ps -eo pid,user,%mem,%cpu,rss,comm,args --sort=-rss
+   7657 docente   0.0  0.0  4088 sh              sh /home/docente/.xinitrc
+   7633 docente   0.0  0.0  3832 startx          /bin/sh /usr/bin/startx
+   7652 docente   0.0  0.0  2684 xinit           xinit /home/docente/.xinitrc -- /usr/bin/X :0 vt1 -keeptty -auth /home/docente/.serverauth.7633
+   8634 docente   0.0 10.0  2676 bash            -bash
+   8642 docente   0.0  0.0  2644 head            head -15
+   8635 docente   0.0  0.0  2448 tee             tee /home/docente/pruebas/pru03_grafica.txt
+
+===== DISCO =====
+S.ficheros     Tamaño Usados  Disp Uso% Montado en
+/dev/root         30G   9,4G   19G  34% /
+
+===== OBJETIVO GRAFICO =====
+graphical.target
+active
+
+===== SYSTEMD COMO PID 1 =====
+● init.scope - System and Service Manager
+     Loaded: loaded
+  Transient: yes
+     Active: active (running) since Thu 2026-12-17 16:06:06 -03; 2h 43min ago
+       Docs: man:systemd(1)
+      Tasks: 1 (limit: 9530)
+     Memory: 3.1M (peak: 3.4M)
+        CPU: 3.013s
+     CGroup: /init.scope
+             └─1 /sbin/init
+
+dic 17 17:03:31 mi-lfs systemd[1]: sshd.service: This usually indicates unclean termination of a previous run, or service implementation deficiencies.
+dic 17 17:03:31 mi-lfs systemd[1]: sshd.service: Found left-over process 7534 (systemd-tty-ask) in control group while starting unit. Ignoring.
+dic 17 17:03:31 mi-lfs systemd[1]: sshd.service: This usually indicates unclean termination of a previous run, or service implementation deficiencies.
+dic 17 17:03:31 mi-lfs systemd[1]: Started Servicio SSH de EduLFS.
+dic 17 17:04:34 mi-lfs systemd[1]: Created slice User Slice of UID 1000.
+dic 17 17:04:34 mi-lfs systemd[1]: Starting User Runtime Directory /run/user/1000...
+dic 17 17:04:34 mi-lfs systemd[1]: Finished User Runtime Directory /run/user/1000.
+dic 17 17:04:34 mi-lfs systemd[1]: Starting User Manager for UID 1000...
+dic 17 17:04:34 mi-lfs systemd[1]: Started User Manager for UID 1000.
+dic 17 17:04:34 mi-lfs systemd[1]: Started Session 1 of User docente.
