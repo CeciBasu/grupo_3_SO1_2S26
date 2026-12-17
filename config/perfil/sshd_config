@@ -1,0 +1,11 @@
+# /etc/ssh/sshd_config de EduLFS (solo las directivas activas; sin comentarios ni lineas vacias)
+PermitRootLogin no
+AuthorizedKeysFile      .ssh/authorized_keys
+Subsystem       sftp    /usr/libexec/sftp-server
+AllowUsers docente estudiante1
+MaxAuthTries 3
+LoginGraceTime 30
+MaxSessions 3
+ClientAliveInterval 300
+ClientAliveCountMax 2
+AllowTcpForwarding no
