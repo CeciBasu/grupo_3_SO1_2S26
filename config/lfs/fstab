@@ -1,0 +1,8 @@
+# Begin /etc/fstab
+
+# file system            mount-point  type     options             dump  fsck
+#                                                                        order
+
+PARTUUID=50d681fa-01     /            ext4     defaults            1     1
+
+# End /etc/fstab
