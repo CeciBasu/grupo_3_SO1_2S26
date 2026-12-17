@@ -1,4 +1,4 @@
-# EduLFS - Fichas de los 8 controles (apartado 16)
+# EduLFS - Fichas de los 8 controles
 
 Perfil: distribución educativa. `docente` administra (sudo vía `wheel`); los estudiantes (`estudiante1`, ...) son usuarios sin privilegios. Servicio principal: OpenSSH con unidad systemd propia (`sshd.service`).
 
