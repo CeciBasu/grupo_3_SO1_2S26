@@ -6,7 +6,7 @@ Grupo 3 - SO1 2S26. Cada caso tiene: objetivo, pasos, resultado esperado, result
 - Los identificadores `PRU-NN` se usan igual en el informe, el manual y el diario.
 - Los 8 controles usan los mismos identificadores que `controles/fichas_controles.md` y `auditoria/auditar.sh`.
 - Las rutas de evidencia son relativas a la raíz del repositorio.
-- Los resultados "obtenidos" salen de los archivos de `evidencias/` y del `diario.md`. Lo que todavía no tiene archivo en el repo está en la sección **Pendientes** al final.
+- Los resultados "obtenidos" salen de los archivos de `evidencias/` y del `diario.md`. Al final hay una sección con otras evidencias (H9 y postura inicial del 09/12).
 
 ## Resumen
 
@@ -15,7 +15,7 @@ Grupo 3 - SO1 2S26. Cada caso tiene: objetivo, pasos, resultado esperado, result
 | PRU-01 | Arranque independiente y systemd como PID 1 | Parte 1 | Completa |
 | PRU-02 | Servicio en red después de reiniciar | Parte 1 | Completa |
 | PRU-03 | Sesión gráfica ligera | Parte 1 | Completa |
-| PRU-04 | Servicio principal (`sshd.service`): unidad y registros | Parte 2 | Completa (ver pendientes) |
+| PRU-04 | Servicio principal (`sshd.service`): unidad, ciclo de vida y registros | Parte 2 | Completa |
 | PRU-05 | CAT-SSH-01 | Control | Completa |
 | PRU-06 | CAT-SSH-03 | Control | Completa |
 | PRU-07 | CAT-IDN-04 | Control | Completa |
@@ -72,10 +72,10 @@ Grupo 3 - SO1 2S26. Cada caso tiene: objetivo, pasos, resultado esperado, result
 ## PRU-04 - Servicio principal: unidad propia y registros
 
 - **Objetivo:** comprobar que `sshd.service` es una unidad escrita por el grupo, con el sandbox aplicado, y que sus eventos quedan en el journal.
-- **Pasos:** `systemctl show sshd -p FragmentPath -p DropInPaths -p MainPID`; `systemctl status sshd`; `journalctl -u sshd -b`.
+- **Pasos:** `systemctl show sshd -p FragmentPath -p DropInPaths -p MainPID`; `systemctl status sshd`; `journalctl -u sshd -b`; ciclo `systemctl restart`, `stop` y `start` con `ss -tln` y `systemctl is-enabled`.
 - **Resultado esperado:** la unidad es `/etc/systemd/system/sshd.service` con el drop-in `10-sandbox.conf`; el journal registra el inicio, las conexiones y las elevaciones con `sudo`.
-- **Resultado obtenido:** `FragmentPath=/etc/systemd/system/sshd.service`, `DropInPaths=.../sshd.service.d/10-sandbox.conf`, `MainPID=257`. El journal muestra `Started Servicio SSH de EduLFS`, `Server listening on 0.0.0.0 port 22` y `:: port 22`, los logins `Accepted password for docente` y su desconexión, y el uso de `sudo` por `docente`. Las dos tareas previas (`ssh-keygen -A` y `sshd -t`) terminaron con `status=0/SUCCESS`.
-- **Evidencia:** `evidencias/parte2/pruebas/pru04_servicio.txt`, `evidencias/parte2/pruebas/pru02_red.txt`, `config/perfil/sshd.service`, `config/perfil/sshd_config`. El ciclo `stop`/`start`/`restart` del 28/11 está en el diario (ver pendientes).
+- **Resultado obtenido:** `FragmentPath=/etc/systemd/system/sshd.service`, `DropInPaths=.../sshd.service.d/10-sandbox.conf`, `MainPID=257`. El journal muestra `Started Servicio SSH de EduLFS`, `Server listening on 0.0.0.0 port 22` y `:: port 22`, los logins `Accepted password for docente` y su desconexión, y el uso de `sudo` por `docente`. Las dos tareas previas (`ssh-keygen -A` y `sshd -t`) terminaron con `status=0/SUCCESS`. El ciclo de vida (18/12): tras `restart` el servicio queda `active (running)`; tras `stop` queda `inactive` y no hay escucha en el puerto 22; tras `start` vuelve a `active`, `enabled` y escuchando en `0.0.0.0:22` y `*:22` (PID 384). Las sesiones SSH abiertas sobreviven al reinicio porque la unidad usa `KillMode=process`, y por eso el journal muestra avisos "Found left-over process".
+- **Evidencia:** `evidencias/parte2/pruebas/pru04_servicio.txt`, `evidencias/parte2/pruebas/pru02_red.txt`, `evidencias/parte2/pruebas/evidencia_sshd.txt` (ciclo de vida), `config/perfil/sshd.service`, `config/perfil/sshd_config`. La primera demostración del ciclo (28/11, PID 9261 a 9304) está en el `diario.md`.
 
 ---
 
@@ -175,11 +175,7 @@ En todas, la verificación automática es `auditar.sh` (la misma condición que 
 
 ---
 
-## Pendientes
+## Otras evidencias
 
-Estos puntos no tienen archivo de evidencia en el repo. Hay que subirlo o ejecutar la prueba y anotar el resultado:
-
-1. **Ciclo de vida de `sshd.service` (PRU-04).** El diario (28/11) describe `restart` (PID 9261 a 9304), `stop` (`inactive (dead)` y sin escucha en el 22), `start` e `is-enabled`, pero `evidencia_sshd.txt` no está en el repo. O se sube ese archivo, o se repite el ciclo y se guarda la salida.
-2. **Captura del primer arranque** (`mi-lfs login:`) para PRU-01. Opcional: `pru01_arranque.txt` ya prueba el arranque propio.
-3. **Hallazgo H9 (contraseñas, `minlen=8`).** Faltan `system-password.antes` y `system-password.despues` en `evidencias/parte2/hardening/`.
-4. **Postura inicial del 09/12.** Solo está la del 28/11 en `evidencias/parte2/postura_inicial/`.
+- **Hallazgo H9 (longitud mínima de contraseñas).** `PASS_MIN_LEN` de `/etc/login.defs` no tiene efecto con PAM; se agregó `obscure minlen=8` a la línea `pam_unix.so` de `/etc/pam.d/system-password`. Pasos: respaldo del archivo, cambio con `sed`, `diff`, y prueba de `passwd` con un usuario temporal (borrado después). Resultado: una contraseña corta se rechaza ("Debe elegir una contraseña más larga") y una larga se acepta. El cambio se hizo el 10/12; se repitió el 18/12 en la VM para dejar evidencia con respaldo. Archivos: `evidencias/parte2/hardening/system-password.antes`, `system-password.despues`, `system-password.diff` y `prueba_passwd.txt`.
+- **Postura inicial del sistema completo (09/12).** `evidencias/parte2/postura_inicial/20261209_1906/`, junto a la del 28/11 (`20261128_1538`).
