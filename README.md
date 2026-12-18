@@ -107,7 +107,7 @@ Detalle por control en `informes/comparacion.md`.
 | Fichas de los 8 controles | Hecho |
 | Informes de auditoría inicial y final | Hecho |
 | Diario y registro de IA | Hecho |
-| Plan de pruebas | Escrito; falta completar evidencias marcadas como pendientes |
+| Plan de pruebas | Hecho |
 | Archivos de `config/lfs/` y `config/perfil/` | Hecho |
 | Informe técnico y manual técnico (`docs/`) | Hecho |
 
