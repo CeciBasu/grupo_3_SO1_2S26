@@ -1,0 +1,38 @@
+== archivos sensibles ==
+-rw-r--r-- 1 root root  564 dic  3 17:35 /etc/group
+-rw-r--r-- 1 root root 1011 nov 28 15:20 /etc/passwd
+-r-------- 1 root root  667 nov 28 15:21 /etc/shadow
+-rw-r--r-- 1 root root 3322 nov 28 15:17 /etc/ssh/sshd_config
+-r--r----- 1 root root 5053 dic  3 17:35 /etc/sudoers
+
+== carpetas clave ==
+drwxr-xr-x 4 root        root        4096 nov 28 15:17 /etc/ssh
+drwxr-xr-x 5 docente     docente     4096 dic  9 18:23 /home/docente
+drwxr-xr-x 2 estudiante1 estudiante1 4096 nov 28 15:20 /home/estudiante1
+drwxr-x--- 5 root        root        4096 dic  4 10:20 /root
+drwxrwxrwt 7 root        root         160 dic  9 18:24 /tmp
+drwxr-xr-x 4 root        root        4096 nov 21 19:53 /var/log
+
+== SUID ==
+/usr/libexec/dbus-daemon-launch-helper
+/usr/libexec/ssh-keysign
+/usr/sbin/unix_chkpwd
+/usr/bin/chage
+/usr/bin/gpasswd
+/usr/bin/passwd
+/usr/bin/su
+/usr/bin/traceroute
+/usr/bin/newgidmap
+/usr/bin/newgrp
+/usr/bin/sudo
+/usr/bin/ping6
+/usr/bin/mount
+/usr/bin/chsh
+/usr/bin/umount
+/usr/bin/ping
+/usr/bin/newuidmap
+/usr/bin/chfn
+
+== archivos escribibles por todos ==
+
+== directorios escribibles por todos sin sticky ==

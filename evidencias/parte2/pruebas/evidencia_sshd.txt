@@ -1,0 +1,25 @@
+== restart ==
+● sshd.service - Servicio SSH de EduLFS
+     Loaded: loaded (/etc/systemd/system/sshd.service; enabled; preset: enabled)
+    Drop-In: /etc/systemd/system/sshd.service.d
+             └─10-sandbox.conf
+     Active: active (running) since Fri 2026-12-18 07:16:55 -03; 47ms ago
+ Invocation: 66fdcaa07e1c4da6ab85182d306cb618
+
+== stop ==
+inactive
+Sin escucha en el puerto 22
+
+== start ==
+active
+enabled
+LISTEN 0      0            0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=384,fd=6))
+LISTEN 0      0                  *:22              *:*    users:(("sshd",pid=384,fd=7))
+dic 18 07:16:58 mi-lfs systemd[1]: sshd.service: This usually indicates unclean termination of a previous run, or service implementation deficiencies.
+dic 18 07:16:58 mi-lfs systemd[1]: sshd.service: Found left-over process 268 (sshd-session) in control group while starting unit. Ignoring.
+dic 18 07:16:58 mi-lfs systemd[1]: sshd.service: This usually indicates unclean termination of a previous run, or service implementation deficiencies.
+dic 18 07:16:58 mi-lfs systemd[1]: sshd.service: Found left-over process 269 (bash) in control group while starting unit. Ignoring.
+dic 18 07:16:58 mi-lfs systemd[1]: sshd.service: This usually indicates unclean termination of a previous run, or service implementation deficiencies.
+dic 18 07:16:58 mi-lfs systemd[1]: Started Servicio SSH de EduLFS.
+dic 18 07:16:58 mi-lfs sshd[384]: Server listening on 0.0.0.0 port 22.
+dic 18 07:16:58 mi-lfs sshd[384]: Server listening on :: port 22.

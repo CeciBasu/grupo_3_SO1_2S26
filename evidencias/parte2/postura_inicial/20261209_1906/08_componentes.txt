@@ -1,0 +1,21 @@
+== sistema ==
+NAME="Linux From Scratch"
+VERSION="13.1-systemd"
+ID=lfs
+PRETTY_NAME="Linux From Scratch 13.1-systemd"
+VERSION_CODENAME="mi-lfs"
+HOME_URL="https://www.linuxfromscratch.org/lfs/"
+RELEASE_TYPE="stable"
+13.1-systemd
+
+== versiones ==
+OpenSSL 4.0.1 9 Jun 2026 (Library: OpenSSL 4.0.1 9 Jun 2026)
+OpenSSH_10.6p2, OpenSSL 4.0.1 9 Jun 2026
+GNU bash, versión 5.3.0(1)-release (x86_64-pc-linux-gnu)
+systemd 261 (261.2)
+
+== firewall ==
+Sin herramienta de firewall instalada
+
+== herramientas de auditoria ==
+lynis no instalado

@@ -1,0 +1,24 @@
+Script iniciado en 2026-12-18 07:24:15-03:00 [COMMAND="su - prueba -c passwd" TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="76" LINES="43"]
+]3008;start=a17631ba811a4bfeb243563482ad7dd7;user=root;hostname=mi-lfs;machineid=2cd0aaf362a644d193b3f4e6e130c99d;bootid=c16921214f6840189ea7418341e8fe96;pid=632;pidfdid=8345;comm=su;targetuser=prueba;type=session\Cambiando la contraseña de prueba.
+Contraseña actual: 
+Nueva contraseña: 
+Vuelva a escribir la nueva contraseña: 
+Debe elegir una contraseña más larga.
+Nueva contraseña: 
+Vuelva a escribir la nueva contraseña: 
+La contraseña no ha sido modificada.
+Nueva contraseña: 
+Vuelva a escribir la nueva contraseña: 
+La contraseña no ha sido modificada.
+passwd: Error de manipulación del testigo de autenticación
+passwd: no se ha cambiado la contraseña
+]3008;end=a17631ba811a4bfeb243563482ad7dd7\
+Script terminado en 2026-12-18 07:25:01-03:00 [CÓDIGO_SALIDA_ORDEN="10"]
+Script iniciado en 2026-12-18 07:25:08-03:00 [COMMAND="su - prueba -c passwd" TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="76" LINES="43"]
+]3008;start=ccca73b77c1e4cbdb700ac9f2084aa1f;user=root;hostname=mi-lfs;machineid=2cd0aaf362a644d193b3f4e6e130c99d;bootid=c16921214f6840189ea7418341e8fe96;pid=657;pidfdid=4267;comm=su;targetuser=prueba;type=session\Cambiando la contraseña de prueba.
+Contraseña actual: 
+Nueva contraseña: 
+Vuelva a escribir la nueva contraseña: 
+passwd: contraseña actualizada correctamente
+]3008;end=ccca73b77c1e4cbdb700ac9f2084aa1f\
+Script terminado en 2026-12-18 07:25:28-03:00 [CÓDIGO_SALIDA_ORDEN="0"]
